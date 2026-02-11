@@ -21,7 +21,7 @@ public class GoogleSearchTest extends BaseTest {
         
         // Bước 4: Chờ và kiểm tra kết quả
         // Tìm phần tử chứa kết quả tìm kiếm
-        WebElement results = driver.findElement(By.id("result-stats"));
+        WebElement results = driver.findElement(By.id("load"));
         
         // Bước 5: Assertion - Kiểm tra kết quả không rỗng
         Assert.assertNotNull(results, "Không tìm thấy kết quả tìm kiếm");
